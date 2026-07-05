@@ -298,7 +298,7 @@ Berdasarkan kelengkapan implementasi seluruh konsep pemrograman berorientasi obj
 - **NPM**: 2410010605
 - **Mata Kuliah**: Pemrograman Berbasis Objek 1
 
-## Spesification
+## Specifications
 
 - Frontend : [Svelte](https://svelte.dev) + [Vite](https://vite.dev) ([Check Here](https://github.com/ApriadiS/frontend-chat-system.git))
 - Backend : [Java](https://www.java.com) + [Javelin](https://javalin.io)
