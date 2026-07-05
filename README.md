@@ -297,3 +297,11 @@ Berdasarkan kelengkapan implementasi seluruh konsep pemrograman berorientasi obj
 - **Nama**: Apriadi Salim
 - **NPM**: 2410010605
 - **Mata Kuliah**: Pemrograman Berbasis Objek 1
+
+## Spesification
+
+- Frontend : [Svelte](https://svelte.dev) + [Vite](https://vite.dev) ([Check Here](https://github.com/ApriadiS/frontend-chat-system.git))
+- Backend : [Java](https://www.java.com) + [Javelin](https://javalin.io)
+- Database : [Supabase](https://supabase.com)
+- Deployment Frontend : [Vercel](https://vercel.com)
+- Deployment Backend : [Google Cloud Platform](https://cloud.google.com)
